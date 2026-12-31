@@ -1,76 +1,76 @@
 <div align="center">
 
-# Hi, I'm Yossef Badadwy 👋
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Yossef%20Badadwy&fontSize=50&fontColor=ffffff)
 
-### Software Engineer
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Software+Engineer;Web+%7C+Mobile+%7C+Desktop;Problem+Solver)
 
 </div>
 
-## About
+## 👨‍💻 About Me
 
 - 🎓 Graduate of the Faculty of Computers and Information, Benha National University
-- 💻 I build websites, desktop apps and software projects
-- 🧠 Interested in algorithms, problem solving and clean code
+- 🚀 I build websites, applications and software systems
+- 🧠 Interested in algorithms, system design and clean code
 
-## Tech Stack
+## 🧰 Languages
 
-**Languages**
+![languages](https://skillicons.dev/icons?i=py,java,c,cpp,cs,js,ts,php,dart,kotlin,swift,go&perline=12)
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+## 🌐 Web and Mobile
 
-**Web, Mobile and Back End**
+![web](https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,react,nextjs,vue,angular,flutter,androidstudio&perline=12)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+## ⚙️ Back End and Databases
 
-**Databases and Tools**
+![backend](https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi,laravel,spring,dotnet,mysql,postgres,mongodb,firebase&perline=12)
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+## ☁️ DevOps and Tools
 
-## Skills Map
+![tools](https://skillicons.dev/icons?i=git,github,docker,linux,aws,azure,postman,figma,vscode,idea&perline=12)
+
+## 🗺️ Skills Map
 
 ```mermaid
 mindmap
   root((Yossef))
     Web
-      HTML and CSS
-      JavaScript
       React
+      Next.js
+      Tailwind
     Back end
-      Python and Django
+      Django
       Node.js
-      PHP
+      Laravel
+      Spring
     Mobile
       Flutter
-      Dart
-    Databases
+      Android
+    Data
       MySQL
       PostgreSQL
       MongoDB
+    DevOps
+      Docker
+      Linux
+      AWS
     Core
+      OOP
       Data Structures
       Algorithms
-      OOP
 ```
 
-## Featured Projects
+## 📌 Featured Projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Maze Solver](https://github.com/yossefbadadwy/maze-solver) | Solves mazes and compares BFS, DFS and A* | Python, Tkinter |
+| [Maze Solver](https://github.com/yossefbadadwy/maze-solver) | Maze solving GUI that compares BFS, DFS and A* | Python, Tkinter |
+
+## 📫 Contact
+
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yossefbadadwy@gmail.com)
+
+<div align="center">
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
+
+</div>
