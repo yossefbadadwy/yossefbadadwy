@@ -63,11 +63,11 @@ mindmap
       Data Structures
       Algorithms
 ```
-
 ## 📌 Featured Projects
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Qabail Perfumes (قبائل للعطور)](https://yossefbadadwy.github.io/qabail/) | Perfume storefront with live catalog, reviews, taste advisor & admin panel ([Repo](https://github.com/yossefbadadwy/qabail)) | HTML, CSS, JS, Supabase (RLS), GitHub Pages |
 | [Maze Solver](https://github.com/yossefbadadwy/maze-solver) | Maze solving GUI that compares BFS, DFS and A* | Python, Tkinter |
 
 ## 🔍 How A* finds the path
@@ -81,4 +81,3 @@ flowchart LR
   E --> F{Cells left?}
   F -- yes --> B
   F -- no --> G[No path]
-```
